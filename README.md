@@ -1,6 +1,6 @@
 # Abijith Sharma
 
-Engineering leader building production AI infrastructure.
+System Technologist at Dell Technologies. I take AI infrastructure to market through technical sales, evangelism, reference architectures and proofs of concept.
 
 ### [Visit my portfolio →](https://avs6.github.io/)
 
