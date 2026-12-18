@@ -1,6 +1,6 @@
 # Abijith Sharma
 
-System Technologist and Distinguished Member of Technical Staff at Dell Technologies. I take AI infrastructure to market through technical sales, evangelism, reference architectures and proofs of concept.
+DT Select Enterprise Architect and Distinguished Member of Technical Staff at Dell Technologies. I am the technical authority for some of Dell's largest and most strategic global clients, leading enterprise, cloud and AI infrastructure architecture across the Dell Technologies brands, from reference architectures to proofs of concept.
 
 ### [Visit my portfolio →](https://avs6.github.io/)
 
